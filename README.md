@@ -157,7 +157,7 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Author
 
 Built by **Pratham Saxena**: B2B marketer and builder of AI-assisted marketing systems.
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · [GitHub](https://github.com/YOUR-USERNAME)
+[LinkedIn](https://www.linkedin.com/in/prathamsaxena7788/) · [GitHub](https://github.com/pratham7788saxena-web)
 
 ## License
 
