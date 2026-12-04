@@ -47,8 +47,9 @@ Show the answers in a short brief above the draft.
 4. **Jargon check:** replace "innovative solutions", "end-to-end", "seamless", "next-gen" with what they mean, or delete.
 5. **Claim check:** every claim labelled. Results, customers, partners, numbers, roadmap, "first/only/leading", support levels → [NEEDS APPROVAL].
 6. **Partner content:** follow the partner's published brand/co-branding rules (product names, trademark use, logo lockups). Don't name partner tiers or imply endorsement of your results.
-7. Suggest a visual and CTA link.
+7. Suggest a visual and CTA link. Vary the ending: the takeaway, what the company does about it, the link, or sometimes a question (not on every post).
 8. Note how this differs from the personal post on the same theme.
+9. Run `humanizer` (embedded mode) on the final draft.
 
 ## Output format
 

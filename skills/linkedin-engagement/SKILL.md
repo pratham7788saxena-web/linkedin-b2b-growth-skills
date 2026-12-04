@@ -42,7 +42,7 @@ Only a link and you can't open it → ask the user to paste the text. Never gues
 3. **Question-based** (when there's a genuine question): specific, answerable, interesting to an expert; not a test or a pitch.
 
 ### Step 3: Explain each
-One line: what value it adds and which point it builds on.
+One line: what value it adds and which point it builds on. Run `humanizer` (embedded mode) on the three comments; informal comments that already sound human stay as they are.
 
 ### Step 4: Follow-on
 Follow the author? Save as a content idea (`content-log.md` parking lot)? Log in the tracker if a prospect? Suggest a connection request only if the exchange creates a genuine reason (→ `linkedin-outreach`).

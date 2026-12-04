@@ -29,7 +29,7 @@ Read `references/ground-rules.md` first (especially "Accounts and voices"), then
 2. **Problem or industry question**, in their words
 3. **Main insight**: the one takeaway
 4. **Purpose**: educate, start a discussion, share a learning, support a campaign theme
-5. **Call to action**: usually a genuine question; rarely "DM me"
+5. **Ending**: a question is fine sometimes, but not every time. Other endings: the takeaway, a point of view, or a pointer to a source. Never "DM me".
 
 If the user seems unsure of the topic, offer a quick `topic-learning` note first.
 
@@ -41,20 +41,21 @@ If the user seems unsure of the topic, offer a quick `topic-learning` note first
 4. Keep the company light: mention it only with a verified capability, and not in every post (roughly 1 in 4).
 5. Fact-check note and approvals.
 6. Suggest a first comment (e.g. the source link) and 2–3 relevant hashtags.
+7. Run `humanizer` (embedded mode) on both versions.
 
 ## Post craft
 
 - **Hook** (first 2 lines, before "…see more"): a specific observation or question, not a cliché.
 - **Body:** short paragraphs, one idea each; concrete examples; explain acronyms.
 - **Length:** 120–250 words by default.
-- **CTA:** a question experts would enjoy answering.
+- **Ending:** vary it. A question experts would enjoy answering works well sometimes, but not on every post.
 - Natural and professional. No emojis by default; no "Agree?"; no engagement bait.
 
 ## Output format
 
 ```
 ## Brief
-Audience · Problem/question · Insight · Purpose · CTA · Campaign theme · Source(s)
+Audience · Problem/question · Insight · Purpose · Ending type · Campaign theme · Source(s)
 
 ## Version A — [hook style]
 [post]

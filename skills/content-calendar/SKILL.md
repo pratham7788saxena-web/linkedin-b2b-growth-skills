@@ -54,6 +54,7 @@ Every row: **Date · Channel · Audience · Topic · Customer problem · Main me
 - Personal, company and executive posts on one theme use different angles and wording.
 - Rotate formats (text, carousel/document, diagram image, poll, article, video if available).
 - Check the last 4 weeks of `content-log.md`, including hooks and examples. If a message has already led three posts, don't open another post with it.
+- **Endings:** vary them across the week. Questions are fine, but not on every post.
 
 ### Step 6: Dependencies and approvals
 What needs research or approval, from whom, with a "needed by" date. Time-sensitive facts get a "re-check the day before" note.

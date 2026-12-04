@@ -34,7 +34,7 @@ Read `references/ground-rules.md` first. The user sends every message themselves
 | # | Type | Goal | Length | Selling? |
 |---|---|---|---|---|
 | 1 | Connection request | Earn an accept | ≤ 300 chars (LinkedIn's limit; keep ~200). Free plans cap personalised notes, so a no-note request after engaging is often better | None |
-| 2 | First message after connecting | Thank + open a light, relevant thread | 40–80 words | None |
+| 2 | First message after connecting | Thank + open a light, relevant thread | 25–60 words | None |
 | 3 | Follow-up (no reply) | Add value once, low pressure | 30–60 words | None |
 | 4 | Response to their post (DM) | Continue a topic they raised | 40–80 words | None |
 | 5 | Sharing a useful resource | Give something relevant | 40–80 words | Soft: resource, not pitch |
@@ -48,7 +48,7 @@ Rules of thumb: max **2 follow-ups** with no reply, **5–7+ days** apart, then 
 
 1. **Confirm the hook.** Quote the public thing you're referring to (link/date). Older than ~4 weeks → reference lightly or find a newer one.
 2. **Pick the message type** from history.
-3. **Draft 2 versions** (e.g. curious vs direct). Both natural and concise.
+3. **Draft 2 versions** (e.g. curious vs direct). Both short, natural and in the sender's voice. A question is fine, but not in every message.
 4. **Personalisation note:** what public information was used, why it's relevant, what was deliberately *not* assumed.
 5. **Fact check:** any company statement with [VERIFIED] source or [NEEDS APPROVAL].
 6. **Timing:** when to send, when to follow up, tracker update.
@@ -58,10 +58,11 @@ Rules of thumb: max **2 follow-ups** with no reply, **5–7+ days** apart, then 
 - Sound like a real person writing to a peer. No visible template.
 - "I noticed you spoke about X", never "I know you're struggling with X".
 - No invented familiarity ("great to reconnect", "as we discussed") unless true.
-- One idea per message, one question at most.
+- One idea per message. You can ask a question, but not every time.
 - No links or attachments in connection requests. No calendar links in a first message.
 - Honesty about the user's role is disarming: e.g. "I work in marketing at [company] and I'm learning this space; your talk helped."
 - Banned filler: "I hope this finds you well", "synergies", "innovative solutions", "quick 15-minute call to explore".
+- Run `humanizer` (embedded mode) as the last step so the message reads like a person wrote it.
 
 ## Output format
 

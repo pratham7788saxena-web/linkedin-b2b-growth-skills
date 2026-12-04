@@ -1,11 +1,12 @@
 # LinkedIn B2B Growth Skills
 
-**16 Claude skills that run an evidence-based LinkedIn B2B marketing and lead-generation system:** learn the topic, find the right accounts and people, write posts, comments and outreach, plan campaigns, track a pipeline and review results every week.
+**17 Claude skills that run an evidence-based LinkedIn B2B marketing and lead-generation system:** learn the topic, find the right accounts and people, write posts, comments and outreach, plan campaigns, track a pipeline and review results every week.
 
 Works in **Claude Code** (as a plugin) and **Claude.ai / Cowork** (as uploaded skills).
 
 [![Validate skills](https://img.shields.io/github/actions/workflow/status/pratham7788saxena-web/linkedin-b2b-growth-skills/validate.yml?branch=main&label=validate%20skills)](https://github.com/pratham7788saxena-web/linkedin-b2b-growth-skills/actions/workflows/validate.yml)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 ---
 
 ## Why this exists
@@ -19,6 +20,7 @@ This system does the opposite. It was built and refined while running real B2B L
 - **Never invent.** No made-up people, titles, customers, results or pain points.
 - **Humans send everything.** No bots, scrapers or auto-connect tools. It respects LinkedIn's rules.
 - **Relevance over volume.** A like or an accepted request is not a lead.
+- **Sounds like a person.** Questions now and then, not on every post, and every draft gets a final pass that removes AI-writing patterns.
 - **A closed loop.** Weekly reviews feed next week's plan.
 
 ## The system
@@ -41,6 +43,7 @@ flowchart LR
     S11 --> S12[12 · weekly-review]
     S12 -->|3 improvements| S9
     S15[15 · linkedin-profile-optimizer] -.-> S5
+    S6 & S7 & S10 & S14 & S5 & S8 --> S16[16 · humanizer]
 ```
 
 | # | Skill | What it does | Stage |
@@ -61,20 +64,21 @@ flowchart LR
 | 13 | [`brand-creative-design`](skills/brand-creative-design/SKILL.md) | On-brand post, carousel and banner design from your brand kit | Design |
 | 14 | [`executive-ghostwriting`](skills/executive-ghostwriting/SKILL.md) | Leader posts with voice capture and written approval for every post | Visibility |
 | 15 | [`linkedin-profile-optimizer`](skills/linkedin-profile-optimizer/SKILL.md) | Audits and rewrites profiles and company pages | Foundation |
+| 16 | [`humanizer`](skills/humanizer/SKILL.md) | Final edit on every post and message: removes 26 AI-writing patterns without changing facts | Final pass |
 
 ## Install
 
 ### Claude Code (plugin)
 
 ```text
-/plugin marketplace add YOUR-USERNAME/linkedin-b2b-growth-skills
+/plugin marketplace add pratham7788saxena-web/linkedin-b2b-growth-skills
 /plugin install linkedin-b2b-growth@linkedin-b2b-growth-skills
 ```
 
 Or copy the skills folder in by hand:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/linkedin-b2b-growth-skills.git
+git clone https://github.com/pratham7788saxena-web/linkedin-b2b-growth-skills.git
 # for every project:
 cp -r linkedin-b2b-growth-skills/skills/* ~/.claude/skills/
 # or for one project only:
@@ -157,8 +161,8 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Author
 
 Built by **Pratham Saxena**: B2B marketer and builder of AI-assisted marketing systems.
-[LinkedIn](https://www.linkedin.com/in/prathamsaxena7788/) · [GitHub](https://github.com/pratham7788saxena-web)
+[GitHub](https://github.com/pratham7788saxena-web)
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The `humanizer` skill is adapted from [blader/humanizer](https://github.com/blader/humanizer) by Siqi Chen (MIT); see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

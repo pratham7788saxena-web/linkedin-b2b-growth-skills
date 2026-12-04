@@ -121,4 +121,9 @@ At the end of each task, give a short **"Record this"** block: the 1–5 lines t
 - No filler phrases ("innovative solutions", "cutting-edge", "seamless", "unlock the power", "in today's fast-paced world", "synergies"). If a phrase like that appears, replace it with what it concretely means, or delete it.
 - Short sentences. Plain words. No emojis unless the user asks.
 - Vary openings and structures; never reuse a hook that `content-log.md` shows was already used.
+- **Final pass:** run the `humanizer` skill on every post, comment, connection request, DM, article and one-pager before it goes to the user as final.
 - End each output with **Next step**: which skill to use next and why.
+
+### Endings and questions
+
+You can end a post or a message with a question, but not every time. Follow normal LinkedIn practice: mix your endings (the takeaway, a point of view, a pointer to a link or carousel, or a question when you really want answers) and keep any question natural and easy to answer.

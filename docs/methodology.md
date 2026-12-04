@@ -10,7 +10,7 @@
 | 3. Find accounts | Which companies show evidence the problem is relevant? | `target-account-research` |
 | 4. Find people | Who owns, influences or feels the problem? | `decision-maker-research` |
 | 5. Qualify | Where does limited time go first? | `lead-qualification` |
-| 6. Build visibility | Will they recognise us before we message? | `personal-linkedin-content`, `company-page-content`, `executive-ghostwriting`, `one-pager-creator`, `brand-creative-design` |
+| 6. Build visibility | Will they recognise us before we message? | `personal-linkedin-content`, `company-page-content`, `executive-ghostwriting`, `one-pager-creator`, `brand-creative-design`, then `humanizer` on every draft |
 | 7. Engage | Can we add value in public first? | `linkedin-engagement` |
 | 8–9. Connect & nurture | Is there a genuine reason to talk? | `linkedin-outreach` |
 | 10. Track & improve | What moved, and what do we change? | `lead-tracker`, `weekly-review` |

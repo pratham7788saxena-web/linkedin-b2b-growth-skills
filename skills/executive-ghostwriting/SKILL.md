@@ -47,8 +47,9 @@ One weekly theme can move across all three: different angle, different day, no c
 1. Confirm pillars (3–4), e.g. a strategic belief about the industry, an operating philosophy, building the company, a balanced take on a hyped trend. Each pillar names an audience and the campaign it supports. Pillars are proposals until the executive confirms them.
 2. Plan cadence with lead time (e.g. 1–2 posts/week; drafts sent by Thursday for the following week; optional monthly article).
 3. Draft **2 versions** per post in their voice, with [EXEC: …] gaps where only they can supply the substance.
-4. Claim check and approval checklist.
-5. Optional: suggest 3–5 posts by target-account leaders for the executive to comment on, with angle ideas they write or approve themselves.
+4. Endings: usually the executive's point of view; a question is fine sometimes, not every time. Run `humanizer` (embedded mode) on both versions.
+5. Claim check and approval checklist.
+6. Optional: suggest 3–5 posts by target-account leaders for the executive to comment on, with angle ideas they write or approve themselves.
 
 ## Output format
 

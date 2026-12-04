@@ -39,7 +39,7 @@ Read `references/ground-rules.md` and the workspace `company-profile.md` first.
    7. **CTA**: one clear next step that exists (a real page or approved destination).
    8. **Visual structure**: layout blocks, a simple diagram idea, icons.
 3. **Claim table:** every statement with its label and approver.
-4. **Plain-language pass** for a smart but busy reader.
+4. **Plain-language pass** for a smart but busy reader, then `humanizer` (embedded mode) on the page copy.
 5. **Produce the file if asked:** PDF/DOCX/PPTX or a design artifact, clearly marked "DRAFT — for internal review". Visuals via `brand-creative-design`.
 
 ## Output format
